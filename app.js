@@ -101,7 +101,7 @@
       opts: [
         { k: "Move the equity cushion to debt now, as planned", d: `With 6 months left there isn't time to wait for a recovery. You end around ${rs(dip.final)}; a one-time ₹100 closes the last gap.`, rec: true },
         { k: "Wait 2 months, then move it", d: "May recover some of the fall, or lose more. Not suggested this close to the date." },
-        { k: "Move everything to a savings account", d: "Earns 3% instead of 7%. Costs you about ₹900 by month 24." }],
+        { k: "Move everything to a savings account", d: "Earns 3% instead of 7%. Costs you about ₹2,000 by month 24." }],
       why: { en: "Markets fall sometimes, and this one doesn't put your bike at risk. What matters now is the date, not the upside. So I suggest finishing the planned move to debt instead of panic-selling or waiting for a bounce.",
         hi: "बाज़ार कभी-कभी गिरता है, और इस गिरावट से आपकी बाइक का लक्ष्य खतरे में नहीं है। अब तारीख ज़्यादा ज़रूरी है, मुनाफ़ा नहीं। इसलिए सुझाव है कि घबराकर बेचने या उछाल का इंतज़ार करने के बजाय, तय योजना के अनुसार पैसा डेट में ले जाएँ।" } });
     const rally = E.simulate(g, plan, { events: [{ month: 12, type: "equityShock", pct: 0.25 }] });
