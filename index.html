@@ -3,25 +3,40 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GoalPath prototype · PMx 2027 · Team Perfectionists</title>
+<title>GoalPath · Goal-first investing demo · PMx 2027</title>
+<meta name="description" content="GoalPath: a clickable demo of a goal-first investing feature for Groww. PMx 2027 Round 1, Team Perfectionists.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<header class="top">
+  <div class="brand"><span class="logo">G</span><div><b>GoalPath</b><small>Goal-first investing, a concept for Groww</small></div></div>
+  <span class="tag">PMx 2027 · Round 1 · Team Perfectionists</span>
+</header>
 <div class="page">
-  <aside class="side">
-    <h1>GoalPath</h1>
-    <p class="sub">Goal-first investing inside Groww. Clickable concept prototype for PMx 2027 Round 1, Team Perfectionists.</p>
-    <p class="note">Runs the real allocation rules in your browser on the PMx sample user, Aarav. All figures are hypothetical, for this exercise only. Not investment advice. No money moves.</p>
-    <ol class="steps">
-      <li><a href="#" data-go="goal">1. Describe the goal</a></li>
-      <li><a href="#" data-go="plan">2. See the plan</a></li>
-      <li><a href="#" data-go="moments">3. Moments that matter</a></li>
-    </ol>
-    <button id="reset" class="ghost">Reset to Aarav</button>
+  <aside class="guide" aria-label="How to use this demo">
+    <h1>Save for one goal, on time.</h1>
+    <p class="lead">This is a working demo. It runs GoalPath's real allocation rules in your browser for the PMx sample user, Aarav, who wants a bike in 2 years.</p>
+    <div class="how">
+      <h2>How to use it</h2>
+      <ol id="guideSteps">
+        <li data-step="0"><b>Set the goal.</b> Type it in plain words, check the details, then tap the green button.</li>
+        <li data-step="1"><b>See the plan.</b> GoalPath tells you honestly whether your money gets there, and what to change.</li>
+        <li data-step="2"><b>Test the plan.</b> Pick a moment like a market fall. See what GoalPath suggests and approve or say not now.</li>
+      </ol>
+    </div>
+    <div class="jump">
+      <h2>Or jump straight to a moment</h2>
+      <div id="jumpList" class="chips"></div>
+    </div>
+    <p class="fine">All figures are hypothetical, for this exercise only. Not investment advice. No money moves and no data leaves your browser.</p>
   </aside>
-  <main class="phone" aria-label="App preview">
-    <div class="bar"><span>9:41</span><span>Groww · Goals</span><span>●●●</span></div>
-    <section id="screen"></section>
+  <main class="device" aria-label="App preview">
+    <div class="status"><span>9:41</span><span>Groww</span><span>5G ▮▮▮</span></div>
+    <nav class="stepper" id="stepper" aria-label="Progress"></nav>
+    <section id="screen" class="screen" tabindex="-1"></section>
+    <div id="dock" class="dock"></div>
   </main>
 </div>
 <script src="engine.js"></script>
